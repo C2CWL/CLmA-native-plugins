@@ -3,6 +3,7 @@ import com.clma.plugin.api.*
 import com.google.zxing.*
 import com.google.zxing.common.BitMatrix
 import com.google.zxing.common.HybridBinarizer
+import com.google.zxing.common.RGBLuminanceSource
 import com.google.zxing.qrcode.QRCodeWriter
 import org.json.JSONObject
 import android.graphics.Bitmap
@@ -12,7 +13,6 @@ import java.io.ByteArrayOutputStream
 import java.util.Base64
 class QrKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(id="com.clma.plugin.qrkit", name="二维码工具", version="0.3.0", description="二维码生成与识别。")
-    private class Luma(w:Int,h:Int,p:IntArray): RGBLuminanceSource(w,h,p) { override fun getRow(y:Int,row:IntArray?):IntArray = super.getRow(y,row) }
     private val gen = object : PluginTool {
         override val descriptor = PluginToolDescriptor(name="qr_generate", description="生成二维码 PNG data URL。", inputSchemaJson="""{"type":"object","properties":{"text":{"type":"string"},"size":{"type":"integer"}},"required":["text"]}""")
         override suspend fun execute(inputJson: String): String {
@@ -31,7 +31,7 @@ class QrKitPlugin : ClmaPlugin {
             val bytes=Base64.getDecoder().decode(raw)
             val bmp=BitmapFactory.decodeByteArray(bytes,0,bytes.size) ?: return "无法解码图片"
             val w=bmp.width; val h=bmp.height; val p=IntArray(w*h); bmp.getPixels(p,0,w,0,0,w,h)
-            val r=MultiFormatReader().decode(BinaryBitmap(HybridBinarizer(Luma(w,h,p))))
+            val r=MultiFormatReader().decode(BinaryBitmap(HybridBinarizer(RGBLuminanceSource(w,h,p))))
             return r.text
         }
     }
