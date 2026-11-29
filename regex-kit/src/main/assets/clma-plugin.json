@@ -1,0 +1,8 @@
+{
+  "id": "com.clma.plugin.regexkit",
+  "name": "Regex Kit",
+  "version": "0.2.0",
+  "description": "Regex match and replace for CLmA.",
+  "minHostVersion": null,
+  "entry": "com.clma.plugin.regexkit.RegexKitPlugin"
+}

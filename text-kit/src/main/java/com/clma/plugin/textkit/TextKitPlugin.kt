@@ -10,7 +10,7 @@ class TextKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
         id = "com.clma.plugin.textkit",
         name = "Text Kit",
-        version = "0.1.0",
+        version = "0.2.0",
         description = "Text transform and statistics.",
     )
 

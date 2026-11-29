@@ -12,7 +12,7 @@ class HashKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
         id = "com.clma.plugin.hashkit",
         name = "Hash Kit",
-        version = "0.1.0",
+        version = "0.2.0",
         description = "SHA-256, MD5 and Base64 helpers.",
     )
 
