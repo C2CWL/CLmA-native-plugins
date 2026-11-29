@@ -10,7 +10,7 @@ class JsonKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
         id = "com.clma.plugin.jsonkit",
         name = "JSON Kit",
-        version = "0.1.0",
+        version = "0.2.0",
         description = "JSON pretty-print and key read.",
     )
 

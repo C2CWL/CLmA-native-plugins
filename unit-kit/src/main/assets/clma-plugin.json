@@ -1,0 +1,8 @@
+{
+  "id": "com.clma.plugin.unitkit",
+  "name": "Unit Kit",
+  "version": "0.2.0",
+  "description": "Length, mass and temperature conversion.",
+  "minHostVersion": null,
+  "entry": "com.clma.plugin.unitkit.UnitKitPlugin"
+}

@@ -7,5 +7,9 @@ Plugins:
 - text-kit: text transform and statistics.
 - hash-kit: SHA-256 / MD5 / Base64.
 - json-kit: JSON pretty-print and key read.
+- uuid-kit: UUID v4 and timestamp conversion.
+- regex-kit: regex match and replace.
+- unit-kit: length, mass and temperature conversion.
+- color-kit: hex/RGB/HSL conversion.
 
 All plugins are pure computation: no permissions, no network, no storage, no external apps.

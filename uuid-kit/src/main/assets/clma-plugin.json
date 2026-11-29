@@ -1,0 +1,8 @@
+{
+  "id": "com.clma.plugin.uuidkit",
+  "name": "Uuid Kit",
+  "version": "0.2.0",
+  "description": "UUID and timestamp helpers for CLmA.",
+  "minHostVersion": null,
+  "entry": "com.clma.plugin.uuidkit.UuidKitPlugin"
+}

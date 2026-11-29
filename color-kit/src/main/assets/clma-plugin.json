@@ -1,0 +1,8 @@
+{
+  "id": "com.clma.plugin.colorkit",
+  "name": "Color Kit",
+  "version": "0.2.0",
+  "description": "Hex/RGB/HSL color conversion.",
+  "minHostVersion": null,
+  "entry": "com.clma.plugin.colorkit.ColorKitPlugin"
+}
