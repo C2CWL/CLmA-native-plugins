@@ -19,7 +19,7 @@ class FetchKitPlugin : ClmaPlugin {
         }
         val code = conn.responseCode
         val stream = if (code in 200..299) conn.inputStream else conn.errorStream
-        val bytes = stream?.use { it.readBytes(524288) } ?: byteArrayOf()
+        val bytes = stream?.use { it.readBytes().take(524288).toByteArray() } ?: byteArrayOf()
         return "status=$code\ncontent-type=${conn.contentType ?: "unknown"}\n" + String(bytes, Charsets.UTF_8)
     }
     private val get = object : PluginTool {
