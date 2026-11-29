@@ -21,7 +21,7 @@ class ColorKitPlugin : ClmaPlugin {
         if (t.length == 6 && t.all { it.isDigit() || it.lowercaseChar() in 'a'..'f' }) {
             return RGB(t.substring(0,2).toInt(16), t.substring(2,4).toInt(16), t.substring(4,6).toInt(16))
         }
-        val parts = t.split(Regex("[,;\s]+")).filter { it.isNotBlank() }
+        val parts = t.split(Regex("[,;\\s]+")).filter { it.isNotBlank() }
         if (parts.size == 3) {
             val rgb = parts.map { it.toIntOrNull() ?: return null }
             if (rgb.all { it in 0..255 }) return RGB(rgb[0], rgb[1], rgb[2])
