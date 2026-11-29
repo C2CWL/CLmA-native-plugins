@@ -1,8 +1,8 @@
 {
   "id": "com.clma.plugin.jsonkit",
-  "name": "JSON Kit",
-  "version": "0.2.0",
-  "description": "JSON pretty-print and key read for CLmA.",
+  "name": "JSON 工具",
+  "version": "0.3.0",
+  "description": "JSON 格式化与字段读取。",
   "minHostVersion": null,
   "entry": "com.clma.plugin.jsonkit.JsonKitPlugin"
 }

@@ -11,9 +11,9 @@ import java.util.Base64
 class HashKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
         id = "com.clma.plugin.hashkit",
-        name = "Hash Kit",
-        version = "0.2.0",
-        description = "SHA-256, MD5 and Base64 helpers.",
+        name = "哈希工具",
+        version = "0.3.0",
+        description = "SHA-256、MD5 与 Base64 工具。",
     )
 
     private val digest = object : PluginTool {

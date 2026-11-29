@@ -12,8 +12,8 @@ import kotlin.math.roundToInt
 
 class ColorKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
-        id = "com.clma.plugin.colorkit", name = "Color Kit", version = "0.2.0",
-        description = "Hex/RGB/HSL color conversion.",
+        id = "com.clma.plugin.colorkit", name = "颜色工具", version = "0.3.0",
+        description = "HEX、RGB 与 HSL 颜色转换。",
     )
     private data class RGB(val r: Int, val g: Int, val b: Int)
     private fun parse(text: String): RGB? {

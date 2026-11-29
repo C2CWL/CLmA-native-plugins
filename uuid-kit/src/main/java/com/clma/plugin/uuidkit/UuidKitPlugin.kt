@@ -11,8 +11,8 @@ import java.util.UUID
 
 class UuidKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
-        id = "com.clma.plugin.uuidkit", name = "UUID Kit", version = "0.2.0",
-        description = "UUID generation and timestamp conversion.",
+        id = "com.clma.plugin.uuidkit", name = "UUID 工具", version = "0.3.0",
+        description = "UUID 生成与时间戳转换。",
     )
     private val uuid = object : PluginTool {
         override val descriptor = PluginToolDescriptor(

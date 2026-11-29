@@ -1,8 +1,8 @@
 {
   "id": "com.clma.plugin.uuidkit",
-  "name": "Uuid Kit",
-  "version": "0.2.0",
-  "description": "UUID and timestamp helpers for CLmA.",
+  "name": "UUID 工具",
+  "version": "0.3.0",
+  "description": "UUID 生成与时间戳转换。",
   "minHostVersion": null,
   "entry": "com.clma.plugin.uuidkit.UuidKitPlugin"
 }

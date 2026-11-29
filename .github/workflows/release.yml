@@ -20,7 +20,7 @@ jobs:
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
       - name: Build plugins
-        run: ./gradlew :text-kit:assembleRelease :hash-kit:assembleRelease :json-kit:assembleRelease :uuid-kit:assembleRelease :regex-kit:assembleRelease :unit-kit:assembleRelease :color-kit:assembleRelease
+        run: ./gradlew :text-kit:assembleRelease :hash-kit:assembleRelease :json-kit:assembleRelease :uuid-kit:assembleRelease :regex-kit:assembleRelease :unit-kit:assembleRelease :color-kit:assembleRelease :fetch-kit:assembleRelease :qr-kit:assembleRelease :image-kit:assembleRelease
       - name: Publish release assets
         uses: softprops/action-gh-release@v2
         with:
@@ -33,3 +33,6 @@ jobs:
             regex-kit/build/outputs/apk/release/regex-kit-release-unsigned.apk
             unit-kit/build/outputs/apk/release/unit-kit-release-unsigned.apk
             color-kit/build/outputs/apk/release/color-kit-release-unsigned.apk
+            fetch-kit/build/outputs/apk/release/fetch-kit-release-unsigned.apk
+            qr-kit/build/outputs/apk/release/qr-kit-release-unsigned.apk
+            image-kit/build/outputs/apk/release/image-kit-release-unsigned.apk

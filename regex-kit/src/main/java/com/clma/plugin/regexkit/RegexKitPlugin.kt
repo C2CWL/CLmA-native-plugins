@@ -9,8 +9,8 @@ import org.json.JSONObject
 
 class RegexKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
-        id = "com.clma.plugin.regexkit", name = "Regex Kit", version = "0.2.0",
-        description = "Regex match and replace.",
+        id = "com.clma.plugin.regexkit", name = "正则工具", version = "0.3.0",
+        description = "正则匹配与替换。",
     )
     private fun regexOf(input: JSONObject): Regex {
         val flags = input.optString("flags")

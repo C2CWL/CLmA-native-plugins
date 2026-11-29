@@ -1,0 +1,8 @@
+{
+  "id": "com.clma.plugin.fetchkit",
+  "name": "联网抓取",
+  "version": "0.3.0",
+  "description": "网页与 API 抓取。",
+  "minHostVersion": null,
+  "entry": "com.clma.plugin.fetchkit.Fetchkit"
+}

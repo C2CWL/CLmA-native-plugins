@@ -1,8 +1,8 @@
 {
   "id": "com.clma.plugin.unitkit",
-  "name": "Unit Kit",
-  "version": "0.2.0",
-  "description": "Length, mass and temperature conversion.",
+  "name": "单位换算",
+  "version": "0.3.0",
+  "description": "长度、重量与温度换算。",
   "minHostVersion": null,
   "entry": "com.clma.plugin.unitkit.UnitKitPlugin"
 }

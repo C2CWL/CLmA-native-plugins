@@ -1,8 +1,8 @@
 {
   "id": "com.clma.plugin.colorkit",
-  "name": "Color Kit",
-  "version": "0.2.0",
-  "description": "Hex/RGB/HSL color conversion.",
+  "name": "颜色工具",
+  "version": "0.3.0",
+  "description": "HEX、RGB 与 HSL 颜色转换。",
   "minHostVersion": null,
   "entry": "com.clma.plugin.colorkit.ColorKitPlugin"
 }

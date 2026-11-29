@@ -9,9 +9,9 @@ import org.json.JSONObject
 class TextKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
         id = "com.clma.plugin.textkit",
-        name = "Text Kit",
-        version = "0.2.0",
-        description = "Text transform and statistics.",
+        name = "文本工具",
+        version = "0.3.0",
+        description = "文本转换与统计。",
     )
 
     private val transform = object : PluginTool {

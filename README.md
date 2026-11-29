@@ -11,5 +11,8 @@ Plugins:
 - regex-kit: regex match and replace.
 - unit-kit: length, mass and temperature conversion.
 - color-kit: hex/RGB/HSL conversion.
+- fetch-kit: HTTP fetch and POST requests.
+- qr-kit: QR generation and decoding.
+- image-kit: image info, resize and compression.
 
 All plugins are pure computation: no permissions, no network, no storage, no external apps.
