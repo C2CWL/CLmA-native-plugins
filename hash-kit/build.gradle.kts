@@ -3,10 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 android {
-    namespace = "com.clma.plugin.hash-kit"
+    namespace = "com.clma.plugin.hashkit"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.clma.plugin.hash-kit"
+        applicationId = "com.clma.plugin.hashkit"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

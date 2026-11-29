@@ -3,10 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 android {
-    namespace = "com.clma.plugin.json-kit"
+    namespace = "com.clma.plugin.jsonkit"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.clma.plugin.json-kit"
+        applicationId = "com.clma.plugin.jsonkit"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
