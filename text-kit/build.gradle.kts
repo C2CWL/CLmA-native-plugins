@@ -3,10 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 android {
-    namespace = "com.clma.plugin.text-kit"
+    namespace = "com.clma.plugin.textkit"
     compileSdk = 35
     defaultConfig {
-        applicationId = "com.clma.plugin.text-kit"
+        applicationId = "com.clma.plugin.textkit"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
