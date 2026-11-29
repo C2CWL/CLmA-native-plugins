@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "clma-native-plugins"
-include(":plugin-api-stub", ":text-kit", ":hash-kit", ":json-kit", ":uuid-kit", ":regex-kit", ":unit-kit", ":color-kit")
+include(":plugin-api-stub", ":text-kit", ":hash-kit", ":json-kit", ":uuid-kit", ":regex-kit", ":unit-kit", ":color-kit", ":fetch-kit", ":qr-kit", ":image-kit")

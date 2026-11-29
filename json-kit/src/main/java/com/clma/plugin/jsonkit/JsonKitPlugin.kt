@@ -9,9 +9,9 @@ import org.json.JSONObject
 class JsonKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
         id = "com.clma.plugin.jsonkit",
-        name = "JSON Kit",
-        version = "0.2.0",
-        description = "JSON pretty-print and key read.",
+        name = "JSON 工具",
+        version = "0.3.0",
+        description = "JSON 格式化与字段读取。",
     )
 
     private val pretty = object : PluginTool {

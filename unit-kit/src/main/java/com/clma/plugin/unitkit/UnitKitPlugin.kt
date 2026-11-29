@@ -10,8 +10,8 @@ import kotlin.math.abs
 
 class UnitKitPlugin : ClmaPlugin {
     override val descriptor = PluginDescriptor(
-        id = "com.clma.plugin.unitkit", name = "Unit Kit", version = "0.2.0",
-        description = "Length, mass and temperature conversion.",
+        id = "com.clma.plugin.unitkit", name = "单位换算", version = "0.3.0",
+        description = "长度、重量与温度换算。",
     )
     private val lengths = mapOf("mm" to 0.001, "cm" to 0.01, "m" to 1.0, "km" to 1000.0,
         "in" to 0.0254, "ft" to 0.3048, "yd" to 0.9144, "mi" to 1609.344)
