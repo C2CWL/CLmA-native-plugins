@@ -19,4 +19,4 @@ android {
     kotlinOptions { jvmTarget = "17" }
 }
 dependencies { compileOnly(project(":plugin-api-stub"))
-    implementation("com.google.zxing:core:3.5.3") }
+    implementation("com.google.zxing:core:3.4.1") }
